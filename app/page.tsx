@@ -19,29 +19,20 @@ export default function Home() {
               I make games and websites. Watch me figure it out.
             </p>
             <p className="max-w-md text-muted">
-              A home for the things I&apos;m making, shared while I&apos;m
-              making them.
+              I&apos;m Kyle Jardine, a web developer and indie game maker.
             </p>
-            <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
-              <a
-                href="#work"
-                className="btn btn-primary btn-lg w-full rounded-lg! border-accent sm:w-auto [--btn-border:var(--color-accent)]"
-              >
-                See what I&apos;m working on
-              </a>
-              <a
-                href="#log"
-                className="btn btn-outline btn-accent btn-lg w-full rounded-lg! sm:w-auto"
-              >
-                Read the log
-              </a>
-            </div>
+            <a
+              href="#stuff"
+              className="btn btn-primary btn-lg w-full rounded-lg! border-accent sm:w-auto [--btn-border:var(--color-accent)]"
+            >
+              See what I&apos;m working on
+            </a>
           </div>
         </section>
 
-        <section id="work" className="flex scroll-mt-8 flex-col gap-6">
+        <section id="stuff" className="flex scroll-mt-8 flex-col gap-6">
           <h2 className="font-display text-[32px] leading-none uppercase md:text-[40px]">
-            Show me the work
+            Latest stuff
           </h2>
           <article className="card rounded-xl! border border-base-300 bg-base-200">
             <div className="card-body gap-4">
@@ -50,24 +41,18 @@ export default function Home() {
                 <span className="badge badge-outline border-base-300">game</span>
                 <span className="badge badge-outline border-base-300">web</span>
               </div>
-              <p className="text-lg">Nothing posted yet.</p>
-              <p className="text-[13px] text-muted md:text-sm">
-                The jar is empty on purpose. First piece lands here.
-              </p>
+              <p className="text-lg">No stuff yet. The jar&apos;s still full.</p>
             </div>
           </article>
         </section>
 
-        <section id="log" className="flex scroll-mt-8 flex-col gap-6">
+        <section id="projects" className="flex scroll-mt-8 flex-col gap-6">
           <h2 className="font-display text-[32px] leading-none uppercase md:text-[40px]">
-            The log
+            Projects
           </h2>
           <article className="card rounded-xl! border border-base-300 bg-base-200">
-            <div className="card-body gap-3">
-              <p className="text-lg">No entries yet.</p>
-              <p className="text-[13px] text-muted md:text-sm">
-                A post is a picture, a caption, a date, and a tag.
-              </p>
+            <div className="card-body">
+              <p className="text-lg">No projects up yet.</p>
             </div>
           </article>
         </section>
