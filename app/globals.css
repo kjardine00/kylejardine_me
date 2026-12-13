@@ -42,3 +42,17 @@
   --color-muted: #a89f90;
   --color-quiet: #857b6c;
 }
+
+.clip-still {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clip-motion {
+    display: none;
+  }
+
+  .clip-still {
+    display: block;
+  }
+}
