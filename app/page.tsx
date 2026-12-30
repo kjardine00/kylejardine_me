@@ -12,8 +12,8 @@ export default function Home() {
 
   return (
     <main className="flex w-full flex-1 flex-col">
-      <section className="mx-auto flex w-full max-w-5xl flex-col gap-8 overflow-x-visible px-5 pt-4 pb-16 md:flex-row md:items-center md:justify-center md:gap-8 md:px-10 md:pt-6 md:pb-24">
-        <div className="flex w-full min-w-0 max-w-xl flex-col items-start gap-2">
+      <section className="mx-auto flex w-full max-w-6xl flex-col gap-10 overflow-x-visible px-5 pb-16 md:flex-row md:items-center md:justify-between md:gap-12 md:px-10 md:pb-24">
+        <div className="flex w-full min-w-0 max-w-2xl flex-col items-start gap-5">
           <div className="relative inline-block max-w-full">
             <Image
               src="/AquariusLogo.svg"
@@ -22,30 +22,30 @@ export default function Home() {
               height={648}
               aria-hidden
               unoptimized
-              className="pointer-events-none absolute top-[-196%] right-[-18%] left-auto h-auto w-[66%] max-w-none rotate-[-12deg] opacity-[0.36] brightness-0 invert"
+              className="pointer-events-none absolute top-[-168%] right-[-14%] left-auto h-auto w-[84%] max-w-none rotate-[-12deg] opacity-[0.16] brightness-0 invert"
             />
-            <h1 className="font-headline relative text-[2.5rem] leading-[0.82] text-base-content sm:text-[3.5rem] md:whitespace-nowrap md:text-[5.25rem] lg:text-[6.25rem]">
+            <h1 className="font-headline relative text-[2.5rem] leading-[0.82] text-base-content sm:text-[3.5rem] md:whitespace-nowrap md:text-[5.5rem] lg:text-[6.5rem]">
               Kyle Jardine
             </h1>
           </div>
-          <p className="w-full max-w-md text-base leading-snug">
+          <p className="w-full max-w-md text-lg leading-relaxed">
             I make games and websites. Watch me figure it out.
           </p>
-          <p className="w-full max-w-md text-sm leading-snug text-muted">
+          <p className="w-full max-w-md text-muted">
             I&apos;m Kyle Jardine, a web developer and indie game maker.
           </p>
           <a
             href="#stuff"
-            className="btn btn-primary btn-lg mt-1 w-full rounded-lg! border-0 sm:w-auto [--btn-border:transparent]"
+            className="btn btn-primary btn-lg w-full rounded-lg! border-0 sm:w-auto [--btn-border:transparent]"
           >
             See what I&apos;m working on
           </a>
         </div>
 
-        <div className="relative mx-auto w-full max-w-[17rem] shrink-0 sm:max-w-[19rem] md:mx-0 md:max-w-[24rem]">
+        <div className="relative mx-auto w-full max-w-[16rem] shrink-0 sm:max-w-xs md:mx-0 md:max-w-sm">
           <div
             aria-hidden
-            className="absolute top-1/2 -left-16 h-48 w-48 -translate-y-1/2 rounded-full bg-primary md:-left-24 md:h-72 md:w-72"
+            className="absolute top-10 -left-8 h-48 w-48 rounded-full bg-primary md:top-12 md:-left-12 md:h-64 md:w-64"
           />
           <Image
             src="/PortraitSelfPhoto1.png"
@@ -53,7 +53,7 @@ export default function Home() {
             width={1416}
             height={1808}
             className="relative h-auto w-full"
-            sizes="(max-width: 640px) 17rem, (max-width: 768px) 19rem, 24rem"
+            sizes="(max-width: 640px) 16rem, (max-width: 768px) 20rem, 24rem"
             preload
           />
         </div>
