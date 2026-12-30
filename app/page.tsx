@@ -14,7 +14,7 @@ export default function Home() {
     <main className="flex w-full flex-1 flex-col">
       <section className="mx-auto flex w-full max-w-6xl flex-col gap-10 overflow-x-clip px-5 pb-16 md:flex-row md:items-center md:justify-between md:gap-12 md:px-10 md:pb-24">
         <div className="flex w-full min-w-0 max-w-2xl flex-col items-start gap-5">
-          <div className="relative w-full">
+          <div className="relative inline-block max-w-full">
             <Image
               src="/AquariusLogo.svg"
               alt=""
@@ -22,9 +22,9 @@ export default function Home() {
               height={648}
               aria-hidden
               unoptimized
-              className="pointer-events-none absolute top-1/2 left-[-0.4rem] h-[165%] w-auto -translate-y-1/2 opacity-[0.18] brightness-0 invert md:left-[-0.8rem]"
+              className="pointer-events-none absolute top-1/2 left-1/2 h-[400%] w-auto max-w-none -translate-x-1/2 -translate-y-1/2 opacity-[0.14] brightness-0 invert"
             />
-            <h1 className="font-headline relative w-full text-[2.5rem] leading-[0.82] text-base-content sm:text-[3.5rem] md:whitespace-nowrap md:text-[5.5rem] lg:text-[6.5rem]">
+            <h1 className="font-headline relative text-[2.5rem] leading-[0.82] text-base-content sm:text-[3.5rem] md:whitespace-nowrap md:text-[5.5rem] lg:text-[6.5rem]">
               Kyle Jardine
             </h1>
           </div>
@@ -36,7 +36,7 @@ export default function Home() {
           </p>
           <a
             href="#stuff"
-            className="btn btn-primary btn-lg w-full rounded-lg! border-accent sm:w-auto [--btn-border:var(--color-accent)]"
+            className="btn btn-primary btn-lg w-full rounded-lg! border-0 sm:w-auto [--btn-border:transparent]"
           >
             See what I&apos;m working on
           </a>
@@ -56,9 +56,6 @@ export default function Home() {
             sizes="(max-width: 640px) 16rem, (max-width: 768px) 20rem, 24rem"
             preload
           />
-          <div className="relative mt-4 max-w-40">
-            <EmptySlot label="Water bearer with a jar" className="px-3 py-3" />
-          </div>
         </div>
       </section>
 
