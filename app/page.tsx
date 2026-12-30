@@ -47,17 +47,15 @@ export default function Home() {
             aria-hidden
             className="absolute top-10 -left-8 h-48 w-48 rounded-full bg-primary md:top-12 md:-left-12 md:h-64 md:w-64"
           />
-          <div className="relative overflow-hidden rounded-[1.15rem] border-[5px] border-accent">
-            <Image
-              src="/PortraitSelfPhoto.jpg"
-              alt="Kyle Jardine"
-              width={4000}
-              height={6000}
-              className="relative h-auto w-full"
-              sizes="(max-width: 640px) 16rem, (max-width: 768px) 20rem, 24rem"
-              preload
-            />
-          </div>
+          <Image
+            src="/PortraitSelfPhoto1.png"
+            alt="Kyle Jardine"
+            width={1416}
+            height={1808}
+            className="relative h-auto w-full"
+            sizes="(max-width: 640px) 16rem, (max-width: 768px) 20rem, 24rem"
+            preload
+          />
           <div className="relative mt-4 max-w-40">
             <EmptySlot label="Water bearer with a jar" className="px-3 py-3" />
           </div>
