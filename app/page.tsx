@@ -12,7 +12,7 @@ export default function Home() {
 
   return (
     <main className="flex w-full flex-1 flex-col">
-      <section className="mx-auto flex w-full max-w-6xl flex-col gap-10 overflow-x-clip px-5 pb-16 md:flex-row md:items-center md:justify-between md:gap-12 md:px-10 md:pb-24">
+      <section className="mx-auto flex w-full max-w-6xl flex-col gap-10 overflow-x-visible px-5 pb-16 md:flex-row md:items-center md:justify-between md:gap-12 md:px-10 md:pb-24">
         <div className="flex w-full min-w-0 max-w-2xl flex-col items-start gap-5">
           <div className="relative inline-block max-w-full">
             <Image
@@ -22,7 +22,7 @@ export default function Home() {
               height={648}
               aria-hidden
               unoptimized
-              className="pointer-events-none absolute top-1/2 left-1/2 h-[400%] w-auto max-w-none -translate-x-1/2 -translate-y-1/2 opacity-[0.14] brightness-0 invert"
+              className="pointer-events-none absolute top-[-168%] right-[-14%] left-auto h-auto w-[84%] max-w-none rotate-[-12deg] opacity-[0.16] brightness-0 invert"
             />
             <h1 className="font-headline relative text-[2.5rem] leading-[0.82] text-base-content sm:text-[3.5rem] md:whitespace-nowrap md:text-[5.5rem] lg:text-[6.5rem]">
               Kyle Jardine
