@@ -36,7 +36,7 @@ export function SignupForm({ variant }: { variant: "compact" | "full" }) {
     <form action="/subscribe/submit" method="post" onSubmit={onSubmit} className="flex max-w-xl flex-col gap-4">
       {variant === "full" ? (
         <>
-          <h1 className="font-display text-[40px] leading-none md:text-[56px]">Get the stuff</h1>
+          <h1 className="font-subhead text-[40px] leading-none md:text-[56px]">Get the stuff</h1>
           <p className="text-lg leading-relaxed">
             Now and then, I&apos;ll send what I&apos;m working on. No spam. Unsubscribe any time.
           </p>

@@ -36,7 +36,7 @@ export default async function StuffPage({
 
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col gap-8 px-5 py-10 md:px-8 md:py-16">
-      <h1 className="font-display text-[40px] leading-none uppercase md:text-[56px]">Stuff</h1>
+      <h1 className="font-subhead text-[40px] leading-none md:text-[56px]">Stuff</h1>
       <p className="max-w-xl text-lg leading-relaxed">
         I go all in on what I make. This site is where I share things while they&apos;re still
         unfinished.

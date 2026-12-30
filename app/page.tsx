@@ -10,29 +10,16 @@ export default function Home() {
   const latest = posts[0];
 
   return (
-    <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col gap-16 px-5 py-10 md:px-8 md:py-16">
-      <section className="flex flex-col gap-8 md:flex-row md:items-end md:gap-12">
-        <div className="relative mx-auto w-full max-w-xs shrink-0 md:mx-0">
-          <div
-            aria-hidden
-            className="absolute top-8 -left-1 h-52 w-52 -rotate-12 rounded-[46%] bg-primary"
-          />
-          <div className="relative mt-2 ml-12 flex aspect-[3/4] items-center rounded-[2rem] border-4 border-accent bg-base-200 p-4">
-            <EmptySlot label="Portrait" className="w-full" />
-          </div>
-          <h1 className="font-display relative -mt-8 ml-4 text-[56px] leading-[0.85] text-base-content uppercase md:text-[72px]">
+    <main className="flex w-full flex-1 flex-col">
+      <section className="mx-auto flex w-full max-w-6xl flex-col gap-10 overflow-x-clip px-5 pb-16 md:flex-row md:items-center md:justify-between md:gap-12 md:px-10 md:pb-24">
+        <div className="flex w-full min-w-0 max-w-2xl flex-col items-start gap-5">
+          <h1 className="font-headline w-full text-[40px] leading-[0.82] text-base-content sm:text-[56px] md:whitespace-nowrap md:text-[88px] lg:text-[104px]">
             Kyle Jardine
           </h1>
-          <div className="mt-4 max-w-40">
-            <EmptySlot label="Water bearer with a jar" className="px-3 py-3" />
-          </div>
-        </div>
-
-        <div className="flex flex-col items-start gap-6">
-          <p className="max-w-md text-lg leading-relaxed">
+          <p className="w-full max-w-md text-lg leading-relaxed">
             I make games and websites. Watch me figure it out.
           </p>
-          <p className="max-w-md text-muted">
+          <p className="w-full max-w-md text-muted">
             I&apos;m Kyle Jardine, a web developer and indie game maker.
           </p>
           <a
@@ -42,57 +29,72 @@ export default function Home() {
             See what I&apos;m working on
           </a>
         </div>
+
+        <div className="relative mx-auto w-full max-w-[16rem] shrink-0 sm:max-w-xs md:mx-0 md:max-w-sm">
+          <div
+            aria-hidden
+            className="absolute top-10 -left-8 h-48 w-48 rounded-full bg-primary md:top-12 md:-left-12 md:h-64 md:w-64"
+          />
+          <div className="relative flex aspect-[3/4] items-center rounded-[1.75rem] border-4 border-accent bg-base-200 p-4">
+            <EmptySlot label="Portrait" className="w-full" />
+          </div>
+          <div className="relative mt-4 max-w-40">
+            <EmptySlot label="Water bearer with a jar" className="px-3 py-3" />
+          </div>
+        </div>
       </section>
 
-      <figure className="flex max-w-xl flex-col gap-3">
-        {latest ? (
-          <Clip media={latest.media} poster={latest.poster} alt={latest.alt} emptyLabel="latest clip" />
-        ) : (
-          <EmptySlot label="latest clip" />
-        )}
-        <figcaption className="text-muted">
-          {latest?.caption ? (
-            <Link href={`/stuff/${latest.slug}`}>{latest.caption}</Link>
+      <div className="mx-auto flex w-full max-w-5xl flex-col gap-16 px-5 pb-10 md:px-8 md:pb-16">
+        <figure className="flex max-w-xl flex-col gap-3">
+          {latest ? (
+            <Clip media={latest.media} poster={latest.poster} alt={latest.alt} emptyLabel="latest clip" />
           ) : (
-            <EmptyBlank label="caption of the latest post" />
+            <EmptySlot label="latest clip" />
           )}
-          {" · "}
-          {latest?.date ? latest.date : <EmptyBlank label="date" />}
-        </figcaption>
-      </figure>
+          <figcaption className="text-muted">
+            {latest?.caption ? (
+              <Link href={`/stuff/${latest.slug}`}>{latest.caption}</Link>
+            ) : (
+              <EmptyBlank label="caption of the latest post" />
+            )}
+            {" · "}
+            {latest?.date ? latest.date : <EmptyBlank label="date" />}
+          </figcaption>
+        </figure>
 
-      <section aria-labelledby="what-im-up-to" className="flex flex-col gap-4">
-        <h2
-          id="what-im-up-to"
-          className="font-display text-[32px] leading-none uppercase md:text-[40px]"
-        >
-          what I&apos;m up to
-        </h2>
-        <p className="max-w-xl text-lg leading-relaxed">
-          I&apos;m making{" "}
-          <EmptyBlank label={'game name or "something I\'m not ready to name yet"'} />, and I
-          build websites for{" "}
-          <EmptyBlank label="who: clients, a day job, friends, all of the above" />.
-        </p>
-      </section>
+        <section aria-labelledby="what-im-up-to" className="flex flex-col gap-4">
+          <h2
+            id="what-im-up-to"
+            className="font-subhead text-[32px] leading-none md:text-[40px]"
+          >
+            what I&apos;m up to
+          </h2>
+          <p className="max-w-xl text-lg leading-relaxed">
+            I&apos;m making{" "}
+            <EmptyBlank label={'game name or "something I\'m not ready to name yet"'} />, and I
+            build websites for{" "}
+            <EmptyBlank label="who: clients, a day job, friends, all of the above" />.
+          </p>
+        </section>
 
-      <section id="stuff" className="flex scroll-mt-8 flex-col gap-6">
-        <h2 className="font-display text-[32px] leading-none uppercase md:text-[40px]">
-          Latest stuff
-        </h2>
-        {latest ? (
-          <PostCard post={latest} showClip={false} />
-        ) : (
-          <p className="text-lg">No stuff yet. The jar&apos;s still full.</p>
-        )}
-      </section>
+        <section id="stuff" className="flex scroll-mt-8 flex-col gap-6">
+          <h2 className="font-subhead text-[32px] leading-none md:text-[40px]">
+            Latest stuff
+          </h2>
+          {latest ? (
+            <PostCard post={latest} showClip={false} />
+          ) : (
+            <p className="text-lg">No stuff yet. The jar&apos;s still full.</p>
+          )}
+        </section>
 
-      <section id="projects" className="flex scroll-mt-8 flex-col gap-6">
-        <h2 className="font-display text-[32px] leading-none uppercase md:text-[40px]">
-          Projects
-        </h2>
-        <ProjectSlots headingLevel="h3" />
-      </section>
+        <section id="projects" className="flex scroll-mt-8 flex-col gap-6">
+          <h2 className="font-subhead text-[32px] leading-none md:text-[40px]">
+            Projects
+          </h2>
+          <ProjectSlots headingLevel="h3" />
+        </section>
+      </div>
     </main>
   );
 }
