@@ -36,7 +36,7 @@ export function SignupForm({ variant }: { variant: "compact" | "full" }) {
     <form action="/subscribe/submit" method="post" onSubmit={onSubmit} className="flex max-w-xl flex-col gap-4">
       {variant === "full" ? (
         <>
-          <h1 className="font-subhead text-[40px] leading-none md:text-[56px]">Get the stuff</h1>
+          <h1 className="font-subhead text-[2.5rem] leading-none md:text-[3.5rem]">Get the stuff</h1>
           <p className="text-lg leading-relaxed">
             Now and then, I&apos;ll send what I&apos;m working on. No spam. Unsubscribe any time.
           </p>
@@ -68,7 +68,7 @@ export function SignupForm({ variant }: { variant: "compact" | "full" }) {
         </button>
       </div>
       {variant === "full" ? (
-        <p className="text-[13px] leading-relaxed text-muted">
+        <p className="text-[0.8125rem] leading-relaxed text-muted">
           I only use your email to send the stuff.{" "}
           <EmptyBlank label="link to a short privacy note" />
         </p>

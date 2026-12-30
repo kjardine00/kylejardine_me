@@ -24,7 +24,7 @@ export default function Home() {
               unoptimized
               className="pointer-events-none absolute top-1/2 left-[-0.4rem] h-[165%] w-auto -translate-y-1/2 opacity-[0.18] brightness-0 invert md:left-[-0.8rem]"
             />
-            <h1 className="font-headline relative w-full text-[40px] leading-[0.82] text-base-content sm:text-[56px] md:whitespace-nowrap md:text-[88px] lg:text-[104px]">
+            <h1 className="font-headline relative w-full text-[2.5rem] leading-[0.82] text-base-content sm:text-[3.5rem] md:whitespace-nowrap md:text-[5.5rem] lg:text-[6.5rem]">
               Kyle Jardine
             </h1>
           </div>
@@ -83,7 +83,7 @@ export default function Home() {
         <section aria-labelledby="what-im-up-to" className="flex flex-col gap-4">
           <h2
             id="what-im-up-to"
-            className="font-subhead text-[32px] leading-none md:text-[40px]"
+            className="font-subhead text-[2rem] leading-none md:text-[2.5rem]"
           >
             what I&apos;m up to
           </h2>
@@ -96,7 +96,7 @@ export default function Home() {
         </section>
 
         <section id="stuff" className="flex scroll-mt-8 flex-col gap-6">
-          <h2 className="font-subhead text-[32px] leading-none md:text-[40px]">
+          <h2 className="font-subhead text-[2rem] leading-none md:text-[2.5rem]">
             Latest stuff
           </h2>
           {latest ? (
@@ -107,7 +107,7 @@ export default function Home() {
         </section>
 
         <section id="projects" className="flex scroll-mt-8 flex-col gap-6">
-          <h2 className="font-subhead text-[32px] leading-none md:text-[40px]">
+          <h2 className="font-subhead text-[2rem] leading-none md:text-[2.5rem]">
             Projects
           </h2>
           <ProjectSlots headingLevel="h3" />

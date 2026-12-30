@@ -12,7 +12,7 @@ function ProjectCard({
   return (
     <article className="card rounded-xl! border border-base-300 bg-base-200">
       <div className="card-body gap-4">
-        <Heading className="font-subhead text-[28px] leading-none md:text-[32px]">
+        <Heading className="font-subhead text-[1.75rem] leading-none md:text-[2rem]">
           {title}
         </Heading>
         <EmptySlot label="Project name" />

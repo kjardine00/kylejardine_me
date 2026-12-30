@@ -29,7 +29,7 @@ export function SignOff({ lines }: { lines: string[] }) {
   );
 
   return (
-    <p className="min-h-16 max-w-md text-[13px] leading-relaxed tracking-[0.14em] text-quiet">
+    <p className="min-h-16 max-w-md text-[0.8125rem] leading-relaxed tracking-[0.14em] text-quiet">
       Cave adsum. Beware, I am here, {line}
     </p>
   );
