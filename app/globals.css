@@ -38,7 +38,37 @@
 
 @theme inline {
   --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-permanent-marker), cursive;
+  --font-display: var(--font-londrina-solid), sans-serif;
   --color-muted: #a89f90;
   --color-quiet: #857b6c;
+}
+
+html {
+  font-size: 120%;
+}
+
+.font-headline {
+  font-family: var(--font-display);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.font-subhead {
+  font-family: var(--font-display);
+  font-weight: 300;
+  text-transform: lowercase;
+}
+
+.clip-still {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clip-motion {
+    display: none;
+  }
+
+  .clip-still {
+    display: block;
+  }
 }
