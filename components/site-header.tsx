@@ -9,7 +9,7 @@ export function SiteHeader() {
 
   if (pathname === "/") {
     return (
-      <header className="flex w-full items-center justify-between gap-4 overflow-x-clip px-5 py-6 md:px-10 md:py-8">
+      <header className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 overflow-x-clip px-5 py-6 md:px-10 md:py-8">
         <Link href="/" aria-label="Kyle Jardine" className="inline-flex">
           <Image
             src="/KJ_LOGO_ Cream.svg"
