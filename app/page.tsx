@@ -3,6 +3,7 @@ import { EmptyBlank, EmptySlot } from "@/components/empty-slot";
 import { PostCard } from "@/components/post-card";
 import { ProjectSlots } from "@/components/project-slots";
 import { getPosts } from "@/lib/posts";
+import Image from "next/image";
 import Link from "next/link";
 
 export default function Home() {
@@ -35,9 +36,14 @@ export default function Home() {
             aria-hidden
             className="absolute top-10 -left-8 h-48 w-48 rounded-full bg-primary md:top-12 md:-left-12 md:h-64 md:w-64"
           />
-          <div className="relative flex aspect-[3/4] items-center rounded-[1.75rem] border-4 border-accent bg-base-200 p-4">
-            <EmptySlot label="Portrait" className="w-full" />
-          </div>
+          <Image
+            src="/PortraitSelfPhotoWithOutline.png"
+            alt="Kyle Jardine"
+            width={354}
+            height={452}
+            className="relative h-auto w-full"
+            preload
+          />
           <div className="relative mt-4 max-w-40">
             <EmptySlot label="Water bearer with a jar" className="px-3 py-3" />
           </div>
