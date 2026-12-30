@@ -14,9 +14,20 @@ export default function Home() {
     <main className="flex w-full flex-1 flex-col">
       <section className="mx-auto flex w-full max-w-6xl flex-col gap-10 overflow-x-clip px-5 pb-16 md:flex-row md:items-center md:justify-between md:gap-12 md:px-10 md:pb-24">
         <div className="flex w-full min-w-0 max-w-2xl flex-col items-start gap-5">
-          <h1 className="font-headline w-full text-[40px] leading-[0.82] text-base-content sm:text-[56px] md:whitespace-nowrap md:text-[88px] lg:text-[104px]">
-            Kyle Jardine
-          </h1>
+          <div className="relative w-full">
+            <Image
+              src="/AquariusLogo.svg"
+              alt=""
+              width={648}
+              height={648}
+              aria-hidden
+              unoptimized
+              className="pointer-events-none absolute top-1/2 left-[-0.4rem] h-[165%] w-auto -translate-y-1/2 opacity-[0.18] brightness-0 invert md:left-[-0.8rem]"
+            />
+            <h1 className="font-headline relative w-full text-[40px] leading-[0.82] text-base-content sm:text-[56px] md:whitespace-nowrap md:text-[88px] lg:text-[104px]">
+              Kyle Jardine
+            </h1>
+          </div>
           <p className="w-full max-w-md text-lg leading-relaxed">
             I make games and websites. Watch me figure it out.
           </p>
@@ -36,14 +47,17 @@ export default function Home() {
             aria-hidden
             className="absolute top-10 -left-8 h-48 w-48 rounded-full bg-primary md:top-12 md:-left-12 md:h-64 md:w-64"
           />
-          <Image
-            src="/PortraitSelfPhotoWithOutline.png"
-            alt="Kyle Jardine"
-            width={354}
-            height={452}
-            className="relative h-auto w-full"
-            preload
-          />
+          <div className="relative overflow-hidden rounded-[1.15rem] border-[5px] border-accent">
+            <Image
+              src="/PortraitSelfPhoto.jpg"
+              alt="Kyle Jardine"
+              width={4000}
+              height={6000}
+              className="relative h-auto w-full"
+              sizes="(max-width: 640px) 16rem, (max-width: 768px) 20rem, 24rem"
+              preload
+            />
+          </div>
           <div className="relative mt-4 max-w-40">
             <EmptySlot label="Water bearer with a jar" className="px-3 py-3" />
           </div>
