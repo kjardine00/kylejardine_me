@@ -22,7 +22,7 @@ export default function Home() {
               height={648}
               aria-hidden
               unoptimized
-              className="pointer-events-none absolute top-[-178%] right-auto left-[-5%] h-auto w-[74%] max-w-none rotate-[-12deg] opacity-[0.22] brightness-0 invert"
+              className="pointer-events-none absolute top-[-108%] right-auto left-[-3%] h-auto w-[52%] max-w-none rotate-[-12deg] opacity-[0.22] brightness-0 invert"
             />
             <h1 className="font-headline relative text-[2.5rem] leading-[0.82] text-base-content sm:text-[3.5rem] md:whitespace-nowrap md:text-[5.5rem] lg:text-[6.5rem]">
               Kyle Jardine
